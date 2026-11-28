@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Library Management System preview">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131620"/>
+      <stop offset="100%" stop-color="#1a1f2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg3)"/>
+  <rect x="48" y="34" width="704" height="292" rx="14" fill="#11141c" stroke="#2c3347" stroke-width="1.5"/>
+  <!-- Top Header -->
+  <text x="74" y="68" fill="#f1f5f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">Library Management System</text>
+  <rect x="530" y="50" width="198" height="26" rx="13" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-opacity="0.5"/>
+  <text x="546" y="67" fill="#4ade80" font-family="ui-monospace, monospace" font-size="11" font-weight="700">✓ 101/101 TESTS PASSING</text>
+  <line x1="48" y1="86" x2="752" y2="86" stroke="#242b3d" stroke-width="1"/>
+  <!-- Catalog Rows -->
+  <rect x="74" y="106" width="414" height="58" rx="9" fill="#181d29" stroke="#2b3346"/>
+  <text x="92" y="130" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Clean Architecture — Robert C. Martin</text>
+  <text x="92" y="150" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">ISBN 978-0134494166 • 5/7 Available</text>
+  <rect x="410" y="122" width="62" height="24" rx="6" fill="rgba(255,191,0,0.14)" stroke="#FFBF00" stroke-opacity="0.5"/>
+  <text x="424" y="138" fill="#FFBF00" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Issue</text>
+
+  <rect x="74" y="176" width="414" height="58" rx="9" fill="#181d29" stroke="#2b3346"/>
+  <text x="92" y="200" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Designing Data-Intensive Applications</text>
+  <text x="92" y="220" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">ISBN 978-1449373320 • Atomic Lock</text>
+  <rect x="410" y="192" width="62" height="24" rx="6" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="420" y="208" fill="#38bdf8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Return</text>
+
+  <rect x="74" y="246" width="414" height="58" rx="9" fill="#181d29" stroke="#2b3346"/>
+  <text x="92" y="270" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">The Pragmatic Programmer</text>
+  <text x="92" y="290" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">ISBN 978-0135957059 • Programming</text>
+  <rect x="410" y="262" width="62" height="24" rx="6" fill="rgba(255,191,0,0.14)" stroke="#FFBF00" stroke-opacity="0.5"/>
+  <text x="424" y="278" fill="#FFBF00" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Issue</text>
+
+  <!-- Right Panel: Team Lead & Test Metrics -->
+  <rect x="508" y="106" width="220" height="198" rx="10" fill="#161b26" stroke="#2b3346"/>
+  <text x="526" y="132" fill="#FFBF00" font-family="ui-monospace, monospace" font-size="10" font-weight="700">TEAM LEAD METRICS</text>
+  <text x="526" y="166" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700">82 + 19</text>
+  <text x="526" y="186" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Backend &amp; Frontend Tests</text>
+  <line x1="526" y1="204" x2="710" y2="204" stroke="#262e42"/>
+  <text x="526" y="226" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• 4-Dev PR Workflow</text>
+  <text x="526" y="248" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• JWT + RBAC Auth</text>
+  <text x="526" y="270" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• Supertest + MongoDB</text>
+</svg>

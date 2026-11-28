@@ -323,6 +323,10 @@ nav a{
 /* Portfolio */
 
 
+#Portfolio{
+    margin-top: 40px;
+}
+
 .project-container{
     margin-top: 30px;
     display: grid;
@@ -335,6 +339,8 @@ nav a{
     border-radius: 12px;
     border: 1px solid #3a3a3a;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
     transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 
@@ -343,14 +349,24 @@ nav a{
     box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);
 }
 
+.project-thumb-link{
+    display: block;
+    overflow: hidden;
+}
+
 .project img{
-    height: 180px;
+    display: block;
     width: 100%;
+    aspect-ratio: 20 / 9;
+    height: auto;
     object-fit: cover;
 }
 
 .card{
     padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .card h3{
@@ -366,14 +382,61 @@ nav a{
     margin-bottom: 15px;
 }
 
+.project-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
 .card span{
     background-color: rgba(255, 191, 0, 0.1);
     color: #FFBF00;
     padding: 4px 8px;
     border-radius: 5px;
     font-size: 0.75rem;
-    margin-right: 5px;
+}
 
+.project-actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid #2e2e2e;
+}
+
+.project-btn{
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.project-btn.primary{
+    background-color: #FFBF00;
+    color: #1a1a1a;
+    border: 1px solid #FFBF00;
+}
+
+.project-btn.primary:hover{
+    background-color: #ffd24d;
+    border-color: #ffd24d;
+}
+
+.project-btn.secondary{
+    background-color: transparent;
+    color: #e0e0e0;
+    border: 1px solid #3a3a3a;
+}
+
+.project-btn.secondary:hover{
+    color: #FFBF00;
+    border-color: #FFBF00;
 }
 
 @media screen and (max-width:1200px) {
@@ -405,6 +468,15 @@ nav a{
         justify-content: center;
         gap: 40px;
     }
+}
+
+
+.project-link {
+    display: block;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
 }
 
 

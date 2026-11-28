@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="ClinicCare healthcare scheduling preview">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f171a"/>
+      <stop offset="100%" stop-color="#142024"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg4)"/>
+  <rect x="48" y="34" width="704" height="292" rx="14" fill="#0d1417" stroke="#22373e" stroke-width="1.5"/>
+  <text x="74" y="68" fill="#ecfeff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">ClinicCare • Patient &amp; Doctor Portal</text>
+  <rect x="536" y="50" width="192" height="24" rx="12" fill="rgba(45,212,191,0.14)" stroke="#2dd4bf" stroke-opacity="0.5"/>
+  <text x="552" y="66" fill="#5eead4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">ZERO DOUBLE-BOOKING</text>
+  <line x1="48" y1="86" x2="752" y2="86" stroke="#1b2d33" stroke-width="1"/>
+  <!-- Appointment Lifecycle Bar -->
+  <rect x="74" y="106" width="654" height="50" rx="9" fill="#131f24" stroke="#22373e"/>
+  <rect x="92" y="119" width="94" height="24" rx="12" fill="rgba(255,191,0,0.15)" stroke="#FFBF00" stroke-opacity="0.6"/>
+  <text x="116" y="135" fill="#FFBF00" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Booked</text>
+  <text x="200" y="135" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">→</text>
+  <rect x="224" y="119" width="114" height="24" rx="12" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="242" y="135" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Checked-In</text>
+  <text x="352" y="135" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">→</text>
+  <rect x="376" y="119" width="112" height="24" rx="12" fill="rgba(34,197,94,0.15)" stroke="#22c55e" stroke-opacity="0.6"/>
+  <text x="394" y="135" fill="#4ade80" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Completed</text>
+  <text x="518" y="135" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">Partial Unique Index</text>
+  <!-- Time Slots Card -->
+  <rect x="74" y="172" width="380" height="132" rx="10" fill="#131f24" stroke="#22373e"/>
+  <text x="94" y="198" fill="#5eead4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">REAL-TIME SLOT AVAILABILITY</text>
+  <rect x="94" y="214" width="76" height="30" rx="6" fill="#1e293b" stroke="#334155"/>
+  <text x="114" y="233" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">09:00</text>
+  <rect x="182" y="214" width="76" height="30" rx="6" fill="rgba(45,212,191,0.16)" stroke="#2dd4bf"/>
+  <text x="202" y="233" fill="#5eead4" font-family="ui-monospace, monospace" font-size="11" font-weight="700">09:30</text>
+  <rect x="270" y="214" width="76" height="30" rx="6" fill="rgba(45,212,191,0.16)" stroke="#2dd4bf"/>
+  <text x="290" y="233" fill="#5eead4" font-family="ui-monospace, monospace" font-size="11" font-weight="700">10:00</text>
+  <rect x="358" y="214" width="76" height="30" rx="6" fill="#1e293b" stroke="#334155"/>
+  <text x="378" y="233" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">10:30</text>
+  <text x="94" y="278" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Digital Diagnosis &amp; Prescription Archive</text>
+  <!-- Revenue Card -->
+  <rect x="474" y="172" width="254" height="132" rx="10" fill="#131f24" stroke="#22373e"/>
+  <text x="494" y="198" fill="#FFBF00" font-family="ui-monospace, monospace" font-size="10" font-weight="700">ADMIN REVENUE DASHBOARD</text>
+  <rect x="498" y="256" width="22" height="32" rx="3" fill="#2dd4bf" fill-opacity="0.45"/>
+  <rect x="530" y="236" width="22" height="52" rx="3" fill="#2dd4bf" fill-opacity="0.65"/>
+  <rect x="562" y="220" width="22" height="68" rx="3" fill="#2dd4bf" fill-opacity="0.85"/>
+  <rect x="594" y="242" width="22" height="46" rx="3" fill="#FFBF00" fill-opacity="0.85"/>
+  <rect x="626" y="212" width="22" height="76" rx="3" fill="#FFBF00"/>
+  <text x="662" y="244" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">RBAC</text>
+  <text x="662" y="262" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">JWT API</text>
+</svg>

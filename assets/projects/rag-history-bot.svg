@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Orient BlackSwan RAG Bot preview">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14121d"/>
+      <stop offset="100%" stop-color="#1d1829"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg5)"/>
+  <rect x="48" y="34" width="704" height="292" rx="14" fill="#12101a" stroke="#312b45" stroke-width="1.5"/>
+  <text x="74" y="66" fill="#f5f3ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Strictly-Grounded RAG Pipeline</text>
+  <rect x="524" y="48" width="204" height="24" rx="12" fill="rgba(167,139,250,0.14)" stroke="#a78bfa" stroke-opacity="0.5"/>
+  <text x="540" y="64" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10" font-weight="700">ZERO HALLUCINATIONS</text>
+  <line x1="48" y1="84" x2="752" y2="84" stroke="#28223a" stroke-width="1"/>
+
+  <!-- Pipeline Nodes -->
+  <rect x="74" y="108" width="142" height="82" rx="9" fill="#191624" stroke="#383052"/>
+  <text x="90" y="132" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="10" font-weight="700">01. INGEST</text>
+  <text x="90" y="152" fill="#ede9fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">91-Page PDF</text>
+  <text x="90" y="172" fill="#9ca3af" font-family="ui-monospace, monospace" font-size="10">SHA-256 Dedupe</text>
+
+  <path d="M222 149 L240 149" stroke="#FFBF00" stroke-width="2"/>
+  <rect x="246" y="108" width="142" height="82" rx="9" fill="#191624" stroke="#383052"/>
+  <text x="262" y="132" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="10" font-weight="700">02. EMBED</text>
+  <text x="262" y="152" fill="#ede9fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">ChromaDB</text>
+  <text x="262" y="172" fill="#9ca3af" font-family="ui-monospace, monospace" font-size="10">MiniLM-L6-v2</text>
+
+  <path d="M394 149 L412 149" stroke="#FFBF00" stroke-width="2"/>
+  <rect x="418" y="108" width="142" height="82" rx="9" fill="#191624" stroke="#383052"/>
+  <text x="434" y="132" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="10" font-weight="700">03. GENERATE</text>
+  <text x="434" y="152" fill="#ede9fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Gemini 2.5</text>
+  <text x="434" y="172" fill="#9ca3af" font-family="ui-monospace, monospace" font-size="10">Strict JSON</text>
+
+  <path d="M566 149 L584 149" stroke="#FFBF00" stroke-width="2"/>
+  <rect x="590" y="108" width="138" height="82" rx="9" fill="#191624" stroke="#FFBF00" stroke-opacity="0.55"/>
+  <text x="606" y="132" fill="#FFBF00" font-family="ui-monospace, monospace" font-size="10" font-weight="700">04. VERIFY</text>
+  <text x="606" y="152" fill="#ede9fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Citation Guard</text>
+  <text x="606" y="172" fill="#4ade80" font-family="ui-monospace, monospace" font-size="10">Pytest Verified</text>
+
+  <!-- Grounding Quote Bar -->
+  <rect x="74" y="212" width="654" height="90" rx="10" fill="#171422" stroke="#312b45"/>
+  <text x="94" y="238" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="11">{"answer": "Verified from catalogue", "citations": [{"book_page": "12", "pdf_page": 15}]}</text>
+  <text x="94" y="264" fill="#9ca3af" font-family="ui-monospace, monospace" font-size="11">• Dual page label tracking (Roman i–iii &amp; book pages 1–88)</text>
+  <text x="94" y="284" fill="#FFBF00" font-family="ui-monospace, monospace" font-size="11">• Exact "Not found" fallback when catalogue evidence is absent</text>
+</svg>

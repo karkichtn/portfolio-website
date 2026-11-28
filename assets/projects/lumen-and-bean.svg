@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Lumen and Bean Co. specialty coffee preview">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17110d"/>
+      <stop offset="100%" stop-color="#221710"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="25%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg2)"/>
+  <rect width="800" height="360" fill="url(#glow2)"/>
+  <rect x="48" y="34" width="704" height="292" rx="14" fill="#140f0c" stroke="#3c2a1e" stroke-width="1.5"/>
+  <!-- Brand Header -->
+  <text x="74" y="68" fill="#fef3c7" font-family="ui-serif, Georgia, serif" font-size="18" font-weight="700" letter-spacing="1.2">LUMEN &amp; BEAN Co.</text>
+  <rect x="598" y="50" width="130" height="24" rx="12" fill="rgba(255,191,0,0.14)" stroke="#FFBF00" stroke-opacity="0.45"/>
+  <text x="615" y="66" fill="#FFBF00" font-family="ui-monospace, monospace" font-size="10" font-weight="700">SCA 88.5 • ₹499+</text>
+  <line x1="48" y1="86" x2="752" y2="86" stroke="#2d2017" stroke-width="1"/>
+  <!-- Left Card: Coffee Lab Cup Layers -->
+  <rect x="74" y="106" width="320" height="198" rx="10" fill="#1b1410" stroke="#3a281d"/>
+  <text x="94" y="132" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10" font-weight="700">INTERACTIVE DRINK LAB</text>
+  <!-- Cup Stack Graphic -->
+  <path d="M138 158 L206 158 L196 248 L148 248 Z" fill="#261b14" stroke="#6b442b" stroke-width="1.5"/>
+  <rect x="147" y="218" width="50" height="28" rx="2" fill="#451a03"/>
+  <rect x="145" y="192" width="54" height="24" rx="2" fill="#d97706" fill-opacity="0.7"/>
+  <rect x="142" y="170" width="60" height="20" rx="2" fill="#fef3c7" fill-opacity="0.88"/>
+  <text x="224" y="182" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Oat Cold Foam</text>
+  <text x="224" y="206" fill="#f59e0b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Caramel Cortado</text>
+  <text x="224" y="232" fill="#d6d3d1" font-family="ui-monospace, monospace" font-size="11">145mg Caffeine</text>
+  <rect x="94" y="266" width="280" height="22" rx="6" fill="#251b15"/>
+  <text x="106" y="281" fill="#d6d3d1" font-family="ui-monospace, monospace" font-size="10">Free Pan-India Shipping &gt; ₹999</text>
+  <!-- Right Card: Brew Guide Timer + Supabase -->
+  <rect x="414" y="106" width="314" height="92" rx="10" fill="#1b1410" stroke="#3a281d"/>
+  <text x="434" y="132" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10" font-weight="700">V60 EXTRACTION TIMER</text>
+  <text x="434" y="168" fill="#fef3c7" font-family="ui-monospace, monospace" font-size="28" font-weight="700">02:45</text>
+  <text x="556" y="158" fill="#a8a29e" font-family="ui-monospace, monospace" font-size="11">Ratio 1:16</text>
+  <text x="556" y="176" fill="#a8a29e" font-family="ui-monospace, monospace" font-size="11">18g → 288ml</text>
+
+  <rect x="414" y="212" width="314" height="92" rx="10" fill="#1b1410" stroke="#3a281d"/>
+  <text x="434" y="238" fill="#4ade80" font-family="ui-monospace, monospace" font-size="10" font-weight="700">SUPABASE POSTGRESQL RLS</text>
+  <text x="434" y="262" fill="#e7e5e4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Cloud Cart, Orders &amp; Subscriptions</text>
+  <text x="434" y="284" fill="#a8a29e" font-family="ui-monospace, monospace" font-size="10">Next.js 16 • React 19 • TypeScript</text>
+</svg>
